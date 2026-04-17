@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <course id="C101">
+        <title>Foundations of Mind Scale: Global Mental Health Trends</title>
+        <description>An introductory course analyzing historical datasets to extract and visualize global trends in mental well-being across different demographics and regions.</description>
+        <instructor>Dr. Elena Rostova</instructor>
+        <schedule>
+            <start_date>2026-05-01</start_date>
+            <end_date>2026-06-15</end_date>
+            <days>Monday, Wednesday</days>
+        </schedule>
+    </course>
+    <course id="C102">
+        <title>Advanced SQL Schema Design for Healthcare Data</title>
+        <description>Deep dive into structuring robust Relational Database Management Systems (RDBMS) for mental health metrics, optimizing schema for the Mind Scale behavior mining system.</description>
+        <instructor>Prof. Marcus Chen</instructor>
+        <schedule>
+            <start_date>2026-05-10</start_date>
+            <end_date>2026-07-20</end_date>
+            <days>Tuesday, Thursday</days>
+        </schedule>
+    </course>
+    <course id="C103">
+        <title>AI Prediction Models in Behavioral Science</title>
+        <description>Learn how to integrate machine learning and predictive modeling to forecast mental health conditions and happiness index trends based on user inputs and historical data.</description>
+        <instructor>Dr. Elena Rostova</instructor>
+        <schedule>
+            <start_date>2026-06-01</start_date>
+            <end_date>2026-08-15</end_date>
+            <days>Monday, Friday</days>
+        </schedule>
+    </course>
+    <course id="C104">
+        <title>Full-Stack Integration for Diagnostics Dashboards</title>
+        <description>Building the bridge between our health databases, backend APIs, and frontend visual dashboards to serve the Mind Scale predictive models dynamically.</description>
+        <instructor>Sarah Jenkins</instructor>
+        <schedule>
+            <start_date>2026-07-01</start_date>
+            <end_date>2026-09-30</end_date>
+            <days>Wednesday, Saturday</days>
+        </schedule>
+    </course>
+    <course id="C105">
+        <title>Advanced Query Optimization and Data Mining</title>
+        <description>Mastering the techniques for querying vast behavioral health databases, focusing on indexing, aggregations, and performance tuning for real-time dashboards.</description>
+        <instructor>Prof. Marcus Chen</instructor>
+        <schedule>
+            <start_date>2026-08-05</start_date>
+            <end_date>2026-10-10</end_date>
+            <days>Tuesday, Thursday</days>
+        </schedule>
+    </course>
+</catalog>
